@@ -1,4 +1,5 @@
-### Gray-Scott Reaction-Diffusion System Simulator
+# Gray-Scott Reaction-Diffusion System Simulator
+
 Reaction–diffusion systems are widely studied in physics, chemistry, and biology as models of self-organization and emergent pattern formation.
 
 This project is an attempt to create a python simulation of the Gray-Scott Reaction-Diffusion system to explore Turing patterns produced by varying the feed rate (f) and kill rate (k).
@@ -9,6 +10,7 @@ as spots, stripes, labyrinths, and fingerprint-like patterns.
 
 ![img](img/e3.gif)
 
+
 ## What's a reaction-diffusion system?
 A reaction–diffusion system is a mathematical model describing two processes occurring simultaneously:
 
@@ -17,6 +19,7 @@ A reaction–diffusion system is a mathematical model describing two processes o
 
 **Gray-Scott Reaction-diffusion system is one such example of this system**
 ---
+
 ## Gray-Scott Reaction-diffusion system:
 This system describes 2 chemicals:
 
@@ -51,7 +54,7 @@ The simulator provides an interactive interface to explore how parameter changes
 
 
 ---
-## MY Experiments and Observations:
+## My Experiments and Observations:
 
 Detailed experiment results and observations can be found here:
 
