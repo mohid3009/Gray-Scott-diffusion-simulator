@@ -8,6 +8,7 @@ The goal of this project is to explore how simple chemical
 interactions can generate complex emergent structures such
 as spots, stripes, labyrinths, and fingerprint-like patterns.
 
+
 ![img](img/e3.gif)
 
 
